@@ -1,0 +1,2549 @@
+[
+  {
+    "scenario": "Scenario 1 - Simple table renames",
+    "queryIndex": 0,
+    "appliedChanges": [
+      "Tables renamed: conversations->sessions, clusters->cluster_groups, themes->topics, evaluations->assessments, evaluators->reviewers"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 1 - Simple table renames",
+    "queryIndex": 1,
+    "appliedChanges": [
+      "Tables renamed: conversations->sessions, clusters->cluster_groups, themes->topics, evaluations->assessments, evaluators->reviewers"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 1 - Simple table renames",
+    "queryIndex": 2,
+    "appliedChanges": [
+      "Tables renamed: conversations->sessions, clusters->cluster_groups, themes->topics, evaluations->assessments, evaluators->reviewers"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 1 - Simple table renames",
+    "queryIndex": 3,
+    "appliedChanges": [
+      "Tables renamed: conversations->sessions, clusters->cluster_groups, themes->topics, evaluations->assessments, evaluators->reviewers"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 1 - Simple table renames",
+    "queryIndex": 4,
+    "appliedChanges": [
+      "Tables renamed: conversations->sessions, clusters->cluster_groups, themes->topics, evaluations->assessments, evaluators->reviewers"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 1 - Simple table renames",
+    "queryIndex": 5,
+    "appliedChanges": [
+      "Tables renamed: conversations->sessions, clusters->cluster_groups, themes->topics, evaluations->assessments, evaluators->reviewers"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 1 - Simple table renames",
+    "queryIndex": 6,
+    "appliedChanges": [
+      "Tables renamed: conversations->sessions, clusters->cluster_groups, themes->topics, evaluations->assessments, evaluators->reviewers"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 1 - Simple table renames",
+    "queryIndex": 7,
+    "appliedChanges": [
+      "Tables renamed: conversations->sessions, clusters->cluster_groups, themes->topics, evaluations->assessments, evaluators->reviewers"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 1 - Simple table renames",
+    "queryIndex": 8,
+    "appliedChanges": [
+      "Tables renamed: conversations->sessions, clusters->cluster_groups, themes->topics, evaluations->assessments, evaluators->reviewers"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 2 - Column renames",
+    "queryIndex": 0,
+    "appliedChanges": [
+      "Columns renamed: session_id->id, organization_id->org_id, repo_id->repo, trace_id->trace, input_cluster_id->input_cluster, created_at->created_ts, total_cost->session_cost"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 2 - Column renames",
+    "queryIndex": 1,
+    "appliedChanges": [
+      "Columns renamed: session_id->id, organization_id->org_id, repo_id->repo, trace_id->trace, input_cluster_id->input_cluster, created_at->created_ts, total_cost->session_cost"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 2 - Column renames",
+    "queryIndex": 2,
+    "appliedChanges": [
+      "Columns renamed: session_id->id, organization_id->org_id, repo_id->repo, trace_id->trace, input_cluster_id->input_cluster, created_at->created_ts, total_cost->session_cost"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 2 - Column renames",
+    "queryIndex": 3,
+    "appliedChanges": [
+      "Columns renamed: session_id->id, organization_id->org_id, repo_id->repo, trace_id->trace, input_cluster_id->input_cluster, created_at->created_ts, total_cost->session_cost"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 2 - Column renames",
+    "queryIndex": 4,
+    "appliedChanges": [
+      "Columns renamed: session_id->id, organization_id->org_id, repo_id->repo, trace_id->trace, input_cluster_id->input_cluster, created_at->created_ts, total_cost->session_cost"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 2 - Column renames",
+    "queryIndex": 5,
+    "appliedChanges": [
+      "Columns renamed: session_id->id, organization_id->org_id, repo_id->repo, trace_id->trace, input_cluster_id->input_cluster, created_at->created_ts, total_cost->session_cost"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 2 - Column renames",
+    "queryIndex": 6,
+    "appliedChanges": [
+      "Columns renamed: session_id->id, organization_id->org_id, repo_id->repo, trace_id->trace, input_cluster_id->input_cluster, created_at->created_ts, total_cost->session_cost"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 2 - Column renames",
+    "queryIndex": 7,
+    "appliedChanges": [
+      "Columns renamed: session_id->id, organization_id->org_id, repo_id->repo, trace_id->trace, input_cluster_id->input_cluster, created_at->created_ts, total_cost->session_cost"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 2 - Column renames",
+    "queryIndex": 8,
+    "appliedChanges": [
+      "Columns renamed: session_id->id, organization_id->org_id, repo_id->repo, trace_id->trace, input_cluster_id->input_cluster, created_at->created_ts, total_cost->session_cost"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 3 - Add prefix to table names (public_...)",
+    "queryIndex": 0,
+    "appliedChanges": [
+      "Prefix added: public_"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 3 - Add prefix to table names (public_...)",
+    "queryIndex": 1,
+    "appliedChanges": [
+      "Prefix added: public_"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 3 - Add prefix to table names (public_...)",
+    "queryIndex": 2,
+    "appliedChanges": [
+      "Prefix added: public_"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 3 - Add prefix to table names (public_...)",
+    "queryIndex": 3,
+    "appliedChanges": [
+      "Prefix added: public_"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 3 - Add prefix to table names (public_...)",
+    "queryIndex": 4,
+    "appliedChanges": [
+      "Prefix added: public_"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 3 - Add prefix to table names (public_...)",
+    "queryIndex": 5,
+    "appliedChanges": [
+      "Prefix added: public_"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 3 - Add prefix to table names (public_...)",
+    "queryIndex": 6,
+    "appliedChanges": [
+      "Prefix added: public_"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 3 - Add prefix to table names (public_...)",
+    "queryIndex": 7,
+    "appliedChanges": [
+      "Prefix added: public_"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 3 - Add prefix to table names (public_...)",
+    "queryIndex": 8,
+    "appliedChanges": [
+      "Prefix added: public_"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 4 - Merge clusters & cluster_groups -> clusters_v2",
+    "queryIndex": 0,
+    "appliedChanges": [
+      "Merged: clusters->clusters_v2, cluster_groups->clusters_v2"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 4 - Merge clusters & cluster_groups -> clusters_v2",
+    "queryIndex": 1,
+    "appliedChanges": [
+      "Merged: clusters->clusters_v2, cluster_groups->clusters_v2"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 4 - Merge clusters & cluster_groups -> clusters_v2",
+    "queryIndex": 2,
+    "appliedChanges": [
+      "Merged: clusters->clusters_v2, cluster_groups->clusters_v2"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 4 - Merge clusters & cluster_groups -> clusters_v2",
+    "queryIndex": 3,
+    "appliedChanges": [
+      "Merged: clusters->clusters_v2, cluster_groups->clusters_v2"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 4 - Merge clusters & cluster_groups -> clusters_v2",
+    "queryIndex": 4,
+    "appliedChanges": [
+      "Merged: clusters->clusters_v2, cluster_groups->clusters_v2"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 4 - Merge clusters & cluster_groups -> clusters_v2",
+    "queryIndex": 5,
+    "appliedChanges": [
+      "Merged: clusters->clusters_v2, cluster_groups->clusters_v2"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 4 - Merge clusters & cluster_groups -> clusters_v2",
+    "queryIndex": 6,
+    "appliedChanges": [
+      "Merged: clusters->clusters_v2, cluster_groups->clusters_v2"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 4 - Merge clusters & cluster_groups -> clusters_v2",
+    "queryIndex": 7,
+    "appliedChanges": [
+      "Merged: clusters->clusters_v2, cluster_groups->clusters_v2"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 4 - Merge clusters & cluster_groups -> clusters_v2",
+    "queryIndex": 8,
+    "appliedChanges": [
+      "Merged: clusters->clusters_v2, cluster_groups->clusters_v2"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 5 - JSONB field rename & evaluator renames",
+    "queryIndex": 0,
+    "appliedChanges": [
+      "Columns renamed: substep_names->steps, evaluator_results->eval_results, tags->labels"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 5 - JSONB field rename & evaluator renames",
+    "queryIndex": 1,
+    "appliedChanges": [
+      "Columns renamed: substep_names->steps, evaluator_results->eval_results, tags->labels"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 5 - JSONB field rename & evaluator renames",
+    "queryIndex": 2,
+    "appliedChanges": [
+      "Columns renamed: substep_names->steps, evaluator_results->eval_results, tags->labels"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 5 - JSONB field rename & evaluator renames",
+    "queryIndex": 3,
+    "appliedChanges": [
+      "Columns renamed: substep_names->steps, evaluator_results->eval_results, tags->labels"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 5 - JSONB field rename & evaluator renames",
+    "queryIndex": 4,
+    "appliedChanges": [
+      "Columns renamed: substep_names->steps, evaluator_results->eval_results, tags->labels"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 5 - JSONB field rename & evaluator renames",
+    "queryIndex": 5,
+    "appliedChanges": [
+      "Columns renamed: substep_names->steps, evaluator_results->eval_results, tags->labels"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 5 - JSONB field rename & evaluator renames",
+    "queryIndex": 6,
+    "appliedChanges": [
+      "Columns renamed: substep_names->steps, evaluator_results->eval_results, tags->labels"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 5 - JSONB field rename & evaluator renames",
+    "queryIndex": 7,
+    "appliedChanges": [
+      "Columns renamed: substep_names->steps, evaluator_results->eval_results, tags->labels"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 5 - JSONB field rename & evaluator renames",
+    "queryIndex": 8,
+    "appliedChanges": [
+      "Columns renamed: substep_names->steps, evaluator_results->eval_results, tags->labels"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 6 - Drop some columns (mark as REMOVED_*)",
+    "queryIndex": 0,
+    "appliedChanges": [
+      "Dropped: total_clusters, total_conversations, labels"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 6 - Drop some columns (mark as REMOVED_*)",
+    "queryIndex": 1,
+    "appliedChanges": [
+      "Dropped: total_clusters, total_conversations, labels"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 6 - Drop some columns (mark as REMOVED_*)",
+    "queryIndex": 2,
+    "appliedChanges": [
+      "Dropped: total_clusters, total_conversations, labels"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 6 - Drop some columns (mark as REMOVED_*)",
+    "queryIndex": 3,
+    "appliedChanges": [
+      "Dropped: total_clusters, total_conversations, labels"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 6 - Drop some columns (mark as REMOVED_*)",
+    "queryIndex": 4,
+    "appliedChanges": [
+      "Dropped: total_clusters, total_conversations, labels"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 6 - Drop some columns (mark as REMOVED_*)",
+    "queryIndex": 5,
+    "appliedChanges": [
+      "Dropped: total_clusters, total_conversations, labels"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 6 - Drop some columns (mark as REMOVED_*)",
+    "queryIndex": 6,
+    "appliedChanges": [
+      "Dropped: total_clusters, total_conversations, labels"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 6 - Drop some columns (mark as REMOVED_*)",
+    "queryIndex": 7,
+    "appliedChanges": [
+      "Dropped: total_clusters, total_conversations, labels"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 6 - Drop some columns (mark as REMOVED_*)",
+    "queryIndex": 8,
+    "appliedChanges": [
+      "Dropped: total_clusters, total_conversations, labels"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 7 - Change operators (ILIKE -> LIKE)",
+    "queryIndex": 0,
+    "appliedChanges": [
+      "Operators changed: ILIKE"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 7 - Change operators (ILIKE -> LIKE)",
+    "queryIndex": 1,
+    "appliedChanges": [
+      "Operators changed: ILIKE"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 7 - Change operators (ILIKE -> LIKE)",
+    "queryIndex": 2,
+    "appliedChanges": [
+      "Operators changed: ILIKE"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 7 - Change operators (ILIKE -> LIKE)",
+    "queryIndex": 3,
+    "appliedChanges": [
+      "Operators changed: ILIKE"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 7 - Change operators (ILIKE -> LIKE)",
+    "queryIndex": 4,
+    "appliedChanges": [
+      "Operators changed: ILIKE"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 7 - Change operators (ILIKE -> LIKE)",
+    "queryIndex": 5,
+    "appliedChanges": [
+      "Operators changed: ILIKE"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 7 - Change operators (ILIKE -> LIKE)",
+    "queryIndex": 6,
+    "appliedChanges": [
+      "Operators changed: ILIKE"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 7 - Change operators (ILIKE -> LIKE)",
+    "queryIndex": 7,
+    "appliedChanges": [
+      "Operators changed: ILIKE"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 7 - Change operators (ILIKE -> LIKE)",
+    "queryIndex": 8,
+    "appliedChanges": [
+      "Operators changed: ILIKE"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 8 - Split conversations -> sessions/messages (special moves)",
+    "queryIndex": 0,
+    "appliedChanges": [
+      "Tables renamed: conversations->sessions"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 8 - Split conversations -> sessions/messages (special moves)",
+    "queryIndex": 1,
+    "appliedChanges": [
+      "Tables renamed: conversations->sessions"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 8 - Split conversations -> sessions/messages (special moves)",
+    "queryIndex": 2,
+    "appliedChanges": [
+      "Tables renamed: conversations->sessions"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 8 - Split conversations -> sessions/messages (special moves)",
+    "queryIndex": 3,
+    "appliedChanges": [
+      "Tables renamed: conversations->sessions"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 8 - Split conversations -> sessions/messages (special moves)",
+    "queryIndex": 4,
+    "appliedChanges": [
+      "Tables renamed: conversations->sessions"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 8 - Split conversations -> sessions/messages (special moves)",
+    "queryIndex": 5,
+    "appliedChanges": [
+      "Tables renamed: conversations->sessions"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 8 - Split conversations -> sessions/messages (special moves)",
+    "queryIndex": 6,
+    "appliedChanges": [
+      "Tables renamed: conversations->sessions"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 8 - Split conversations -> sessions/messages (special moves)",
+    "queryIndex": 7,
+    "appliedChanges": [
+      "Tables renamed: conversations->sessions"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 8 - Split conversations -> sessions/messages (special moves)",
+    "queryIndex": 8,
+    "appliedChanges": [
+      "Tables renamed: conversations->sessions"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 9 - Lowercase identifiers & rename CTE",
+    "queryIndex": 0,
+    "appliedChanges": [
+      "Identifiers lowercased",
+      "CTEs renamed: low_clarity_sessions->low_clarity_v2, params->p"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 9 - Lowercase identifiers & rename CTE",
+    "queryIndex": 1,
+    "appliedChanges": [
+      "Identifiers lowercased",
+      "CTEs renamed: low_clarity_sessions->low_clarity_v2, params->p"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 9 - Lowercase identifiers & rename CTE",
+    "queryIndex": 2,
+    "appliedChanges": [
+      "Identifiers lowercased",
+      "CTEs renamed: low_clarity_sessions->low_clarity_v2, params->p"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 9 - Lowercase identifiers & rename CTE",
+    "queryIndex": 3,
+    "appliedChanges": [
+      "Identifiers lowercased",
+      "CTEs renamed: low_clarity_sessions->low_clarity_v2, params->p"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 9 - Lowercase identifiers & rename CTE",
+    "queryIndex": 4,
+    "appliedChanges": [
+      "Identifiers lowercased",
+      "CTEs renamed: low_clarity_sessions->low_clarity_v2, params->p"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 9 - Lowercase identifiers & rename CTE",
+    "queryIndex": 5,
+    "appliedChanges": [
+      "Identifiers lowercased",
+      "CTEs renamed: low_clarity_sessions->low_clarity_v2, params->p"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 9 - Lowercase identifiers & rename CTE",
+    "queryIndex": 6,
+    "appliedChanges": [
+      "Identifiers lowercased",
+      "CTEs renamed: low_clarity_sessions->low_clarity_v2, params->p"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 9 - Lowercase identifiers & rename CTE",
+    "queryIndex": 7,
+    "appliedChanges": [
+      "Identifiers lowercased",
+      "CTEs renamed: low_clarity_sessions->low_clarity_v2, params->p"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 9 - Lowercase identifiers & rename CTE",
+    "queryIndex": 8,
+    "appliedChanges": [
+      "Identifiers lowercased",
+      "CTEs renamed: low_clarity_sessions->low_clarity_v2, params->p"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 10 - Complex: schema qualification + operator change + prefix",
+    "queryIndex": 0,
+    "appliedChanges": [
+      "Columns renamed: description->details",
+      "Prefix added: analytics_",
+      "Operators changed: ILIKE"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 10 - Complex: schema qualification + operator change + prefix",
+    "queryIndex": 1,
+    "appliedChanges": [
+      "Columns renamed: description->details",
+      "Prefix added: analytics_",
+      "Operators changed: ILIKE"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 10 - Complex: schema qualification + operator change + prefix",
+    "queryIndex": 2,
+    "appliedChanges": [
+      "Columns renamed: description->details",
+      "Prefix added: analytics_",
+      "Operators changed: ILIKE"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 10 - Complex: schema qualification + operator change + prefix",
+    "queryIndex": 3,
+    "appliedChanges": [
+      "Columns renamed: description->details",
+      "Prefix added: analytics_",
+      "Operators changed: ILIKE"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 10 - Complex: schema qualification + operator change + prefix",
+    "queryIndex": 4,
+    "appliedChanges": [
+      "Columns renamed: description->details",
+      "Prefix added: analytics_",
+      "Operators changed: ILIKE"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 10 - Complex: schema qualification + operator change + prefix",
+    "queryIndex": 5,
+    "appliedChanges": [
+      "Columns renamed: description->details",
+      "Prefix added: analytics_",
+      "Operators changed: ILIKE"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 10 - Complex: schema qualification + operator change + prefix",
+    "queryIndex": 6,
+    "appliedChanges": [
+      "Columns renamed: description->details",
+      "Prefix added: analytics_",
+      "Operators changed: ILIKE"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 10 - Complex: schema qualification + operator change + prefix",
+    "queryIndex": 7,
+    "appliedChanges": [
+      "Columns renamed: description->details",
+      "Prefix added: analytics_",
+      "Operators changed: ILIKE"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 10 - Complex: schema qualification + operator change + prefix",
+    "queryIndex": 8,
+    "appliedChanges": [
+      "Columns renamed: description->details",
+      "Prefix added: analytics_",
+      "Operators changed: ILIKE"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 11 - Schema migration: move to public schema",
+    "queryIndex": 0,
+    "appliedChanges": [
+      "Columns renamed: description->details, name->title",
+      "Schema prefix: public."
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 11 - Schema migration: move to public schema",
+    "queryIndex": 1,
+    "appliedChanges": [
+      "Columns renamed: description->details, name->title",
+      "Schema prefix: public."
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 11 - Schema migration: move to public schema",
+    "queryIndex": 2,
+    "appliedChanges": [
+      "Columns renamed: description->details, name->title",
+      "Schema prefix: public."
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 11 - Schema migration: move to public schema",
+    "queryIndex": 3,
+    "appliedChanges": [
+      "Columns renamed: description->details, name->title",
+      "Schema prefix: public."
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 11 - Schema migration: move to public schema",
+    "queryIndex": 4,
+    "appliedChanges": [
+      "Columns renamed: description->details, name->title",
+      "Schema prefix: public."
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 11 - Schema migration: move to public schema",
+    "queryIndex": 5,
+    "appliedChanges": [
+      "Columns renamed: description->details, name->title",
+      "Schema prefix: public."
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 11 - Schema migration: move to public schema",
+    "queryIndex": 6,
+    "appliedChanges": [
+      "Columns renamed: description->details, name->title",
+      "Schema prefix: public."
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 11 - Schema migration: move to public schema",
+    "queryIndex": 7,
+    "appliedChanges": [
+      "Columns renamed: description->details, name->title",
+      "Schema prefix: public."
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 11 - Schema migration: move to public schema",
+    "queryIndex": 8,
+    "appliedChanges": [
+      "Columns renamed: description->details, name->title",
+      "Schema prefix: public."
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 12 - Normalize naming: snake_case to camelCase",
+    "queryIndex": 0,
+    "appliedChanges": [
+      "Columns renamed: session_id->sessionId, organization_id->organizationId, repo_id->repoId, created_at->createdAt, input_cluster_id->inputClusterId"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 12 - Normalize naming: snake_case to camelCase",
+    "queryIndex": 1,
+    "appliedChanges": [
+      "Columns renamed: session_id->sessionId, organization_id->organizationId, repo_id->repoId, created_at->createdAt, input_cluster_id->inputClusterId"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 12 - Normalize naming: snake_case to camelCase",
+    "queryIndex": 2,
+    "appliedChanges": [
+      "Columns renamed: session_id->sessionId, organization_id->organizationId, repo_id->repoId, created_at->createdAt, input_cluster_id->inputClusterId"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 12 - Normalize naming: snake_case to camelCase",
+    "queryIndex": 3,
+    "appliedChanges": [
+      "Columns renamed: session_id->sessionId, organization_id->organizationId, repo_id->repoId, created_at->createdAt, input_cluster_id->inputClusterId"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 12 - Normalize naming: snake_case to camelCase",
+    "queryIndex": 4,
+    "appliedChanges": [
+      "Columns renamed: session_id->sessionId, organization_id->organizationId, repo_id->repoId, created_at->createdAt, input_cluster_id->inputClusterId"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 12 - Normalize naming: snake_case to camelCase",
+    "queryIndex": 5,
+    "appliedChanges": [
+      "Columns renamed: session_id->sessionId, organization_id->organizationId, repo_id->repoId, created_at->createdAt, input_cluster_id->inputClusterId"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 12 - Normalize naming: snake_case to camelCase",
+    "queryIndex": 6,
+    "appliedChanges": [
+      "Columns renamed: session_id->sessionId, organization_id->organizationId, repo_id->repoId, created_at->createdAt, input_cluster_id->inputClusterId"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 12 - Normalize naming: snake_case to camelCase",
+    "queryIndex": 7,
+    "appliedChanges": [
+      "Columns renamed: session_id->sessionId, organization_id->organizationId, repo_id->repoId, created_at->createdAt, input_cluster_id->inputClusterId"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 12 - Normalize naming: snake_case to camelCase",
+    "queryIndex": 8,
+    "appliedChanges": [
+      "Columns renamed: session_id->sessionId, organization_id->organizationId, repo_id->repoId, created_at->createdAt, input_cluster_id->inputClusterId"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 13 - Table consolidation: merge related tables",
+    "queryIndex": 0,
+    "appliedChanges": [
+      "Columns renamed: session_id->interactionId, evaluationId->interactionId",
+      "Merged: conversations->interactions, evaluations->interactions"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 13 - Table consolidation: merge related tables",
+    "queryIndex": 1,
+    "appliedChanges": [
+      "Columns renamed: session_id->interactionId, evaluationId->interactionId",
+      "Merged: conversations->interactions, evaluations->interactions"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 13 - Table consolidation: merge related tables",
+    "queryIndex": 2,
+    "appliedChanges": [
+      "Columns renamed: session_id->interactionId, evaluationId->interactionId",
+      "Merged: conversations->interactions, evaluations->interactions"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 13 - Table consolidation: merge related tables",
+    "queryIndex": 3,
+    "appliedChanges": [
+      "Columns renamed: session_id->interactionId, evaluationId->interactionId",
+      "Merged: conversations->interactions, evaluations->interactions"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 13 - Table consolidation: merge related tables",
+    "queryIndex": 4,
+    "appliedChanges": [
+      "Columns renamed: session_id->interactionId, evaluationId->interactionId",
+      "Merged: conversations->interactions, evaluations->interactions"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 13 - Table consolidation: merge related tables",
+    "queryIndex": 5,
+    "appliedChanges": [
+      "Columns renamed: session_id->interactionId, evaluationId->interactionId",
+      "Merged: conversations->interactions, evaluations->interactions"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 13 - Table consolidation: merge related tables",
+    "queryIndex": 6,
+    "appliedChanges": [
+      "Columns renamed: session_id->interactionId, evaluationId->interactionId",
+      "Merged: conversations->interactions, evaluations->interactions"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 13 - Table consolidation: merge related tables",
+    "queryIndex": 7,
+    "appliedChanges": [
+      "Columns renamed: session_id->interactionId, evaluationId->interactionId",
+      "Merged: conversations->interactions, evaluations->interactions"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 13 - Table consolidation: merge related tables",
+    "queryIndex": 8,
+    "appliedChanges": [
+      "Columns renamed: session_id->interactionId, evaluationId->interactionId",
+      "Merged: conversations->interactions, evaluations->interactions"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 14 - Function renaming: PostgreSQL specific functions",
+    "queryIndex": 0,
+    "appliedChanges": [
+      "Columns renamed: substep_names->substeps",
+      "Functions renamed: array_agg->arrayAgg, jsonb_array_elements->jsonbArrayElements"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 14 - Function renaming: PostgreSQL specific functions",
+    "queryIndex": 1,
+    "appliedChanges": [
+      "Columns renamed: substep_names->substeps",
+      "Functions renamed: array_agg->arrayAgg, jsonb_array_elements->jsonbArrayElements"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 14 - Function renaming: PostgreSQL specific functions",
+    "queryIndex": 2,
+    "appliedChanges": [
+      "Columns renamed: substep_names->substeps",
+      "Functions renamed: array_agg->arrayAgg, jsonb_array_elements->jsonbArrayElements"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 14 - Function renaming: PostgreSQL specific functions",
+    "queryIndex": 3,
+    "appliedChanges": [
+      "Columns renamed: substep_names->substeps",
+      "Functions renamed: array_agg->arrayAgg, jsonb_array_elements->jsonbArrayElements"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 14 - Function renaming: PostgreSQL specific functions",
+    "queryIndex": 4,
+    "appliedChanges": [
+      "Columns renamed: substep_names->substeps",
+      "Functions renamed: array_agg->arrayAgg, jsonb_array_elements->jsonbArrayElements"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 14 - Function renaming: PostgreSQL specific functions",
+    "queryIndex": 5,
+    "appliedChanges": [
+      "Columns renamed: substep_names->substeps",
+      "Functions renamed: array_agg->arrayAgg, jsonb_array_elements->jsonbArrayElements"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 14 - Function renaming: PostgreSQL specific functions",
+    "queryIndex": 6,
+    "appliedChanges": [
+      "Columns renamed: substep_names->substeps",
+      "Functions renamed: array_agg->arrayAgg, jsonb_array_elements->jsonbArrayElements"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 14 - Function renaming: PostgreSQL specific functions",
+    "queryIndex": 7,
+    "appliedChanges": [
+      "Columns renamed: substep_names->substeps",
+      "Functions renamed: array_agg->arrayAgg, jsonb_array_elements->jsonbArrayElements"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 14 - Function renaming: PostgreSQL specific functions",
+    "queryIndex": 8,
+    "appliedChanges": [
+      "Columns renamed: substep_names->substeps",
+      "Functions renamed: array_agg->arrayAgg, jsonb_array_elements->jsonbArrayElements"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 15 - Add tenant isolation: prefix with tenant_id",
+    "queryIndex": 0,
+    "appliedChanges": [
+      "Columns renamed: organization_id->tenant_id, repo_id->workspace_id",
+      "Prefix added: tenant_"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 15 - Add tenant isolation: prefix with tenant_id",
+    "queryIndex": 1,
+    "appliedChanges": [
+      "Columns renamed: organization_id->tenant_id, repo_id->workspace_id",
+      "Prefix added: tenant_"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 15 - Add tenant isolation: prefix with tenant_id",
+    "queryIndex": 2,
+    "appliedChanges": [
+      "Columns renamed: organization_id->tenant_id, repo_id->workspace_id",
+      "Prefix added: tenant_"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 15 - Add tenant isolation: prefix with tenant_id",
+    "queryIndex": 3,
+    "appliedChanges": [
+      "Columns renamed: organization_id->tenant_id, repo_id->workspace_id",
+      "Prefix added: tenant_"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 15 - Add tenant isolation: prefix with tenant_id",
+    "queryIndex": 4,
+    "appliedChanges": [
+      "Columns renamed: organization_id->tenant_id, repo_id->workspace_id",
+      "Prefix added: tenant_"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 15 - Add tenant isolation: prefix with tenant_id",
+    "queryIndex": 5,
+    "appliedChanges": [
+      "Columns renamed: organization_id->tenant_id, repo_id->workspace_id",
+      "Prefix added: tenant_"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 15 - Add tenant isolation: prefix with tenant_id",
+    "queryIndex": 6,
+    "appliedChanges": [
+      "Columns renamed: organization_id->tenant_id, repo_id->workspace_id",
+      "Prefix added: tenant_"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 15 - Add tenant isolation: prefix with tenant_id",
+    "queryIndex": 7,
+    "appliedChanges": [
+      "Columns renamed: organization_id->tenant_id, repo_id->workspace_id",
+      "Prefix added: tenant_"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 15 - Add tenant isolation: prefix with tenant_id",
+    "queryIndex": 8,
+    "appliedChanges": [
+      "Columns renamed: organization_id->tenant_id, repo_id->workspace_id",
+      "Prefix added: tenant_"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 16 - Time-based partitioning: rename date columns",
+    "queryIndex": 0,
+    "appliedChanges": [
+      "Tables renamed: conversations->conversations_partitioned",
+      "Columns renamed: created_at->created_date, updated_at->updated_date"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 16 - Time-based partitioning: rename date columns",
+    "queryIndex": 1,
+    "appliedChanges": [
+      "Tables renamed: conversations->conversations_partitioned",
+      "Columns renamed: created_at->created_date, updated_at->updated_date"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 16 - Time-based partitioning: rename date columns",
+    "queryIndex": 2,
+    "appliedChanges": [
+      "Tables renamed: conversations->conversations_partitioned",
+      "Columns renamed: created_at->created_date, updated_at->updated_date"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 16 - Time-based partitioning: rename date columns",
+    "queryIndex": 3,
+    "appliedChanges": [
+      "Tables renamed: conversations->conversations_partitioned",
+      "Columns renamed: created_at->created_date, updated_at->updated_date"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 16 - Time-based partitioning: rename date columns",
+    "queryIndex": 4,
+    "appliedChanges": [
+      "Tables renamed: conversations->conversations_partitioned",
+      "Columns renamed: created_at->created_date, updated_at->updated_date"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 16 - Time-based partitioning: rename date columns",
+    "queryIndex": 5,
+    "appliedChanges": [
+      "Tables renamed: conversations->conversations_partitioned",
+      "Columns renamed: created_at->created_date, updated_at->updated_date"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 16 - Time-based partitioning: rename date columns",
+    "queryIndex": 6,
+    "appliedChanges": [
+      "Tables renamed: conversations->conversations_partitioned",
+      "Columns renamed: created_at->created_date, updated_at->updated_date"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 16 - Time-based partitioning: rename date columns",
+    "queryIndex": 7,
+    "appliedChanges": [
+      "Tables renamed: conversations->conversations_partitioned",
+      "Columns renamed: created_at->created_date, updated_at->updated_date"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 16 - Time-based partitioning: rename date columns",
+    "queryIndex": 8,
+    "appliedChanges": [
+      "Tables renamed: conversations->conversations_partitioned",
+      "Columns renamed: created_at->created_date, updated_at->updated_date"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 17 - Multi-tenant schema: add schema prefix per tenant",
+    "queryIndex": 0,
+    "appliedChanges": [
+      "Columns renamed: organization_id->org_id",
+      "Prefix added: app_",
+      "Schema prefix: tenant_1."
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 17 - Multi-tenant schema: add schema prefix per tenant",
+    "queryIndex": 1,
+    "appliedChanges": [
+      "Columns renamed: organization_id->org_id",
+      "Prefix added: app_",
+      "Schema prefix: tenant_1."
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 17 - Multi-tenant schema: add schema prefix per tenant",
+    "queryIndex": 2,
+    "appliedChanges": [
+      "Columns renamed: organization_id->org_id",
+      "Prefix added: app_",
+      "Schema prefix: tenant_1."
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 17 - Multi-tenant schema: add schema prefix per tenant",
+    "queryIndex": 3,
+    "appliedChanges": [
+      "Columns renamed: organization_id->org_id",
+      "Prefix added: app_",
+      "Schema prefix: tenant_1."
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 17 - Multi-tenant schema: add schema prefix per tenant",
+    "queryIndex": 4,
+    "appliedChanges": [
+      "Columns renamed: organization_id->org_id",
+      "Prefix added: app_",
+      "Schema prefix: tenant_1."
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 17 - Multi-tenant schema: add schema prefix per tenant",
+    "queryIndex": 5,
+    "appliedChanges": [
+      "Columns renamed: organization_id->org_id",
+      "Prefix added: app_",
+      "Schema prefix: tenant_1."
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 17 - Multi-tenant schema: add schema prefix per tenant",
+    "queryIndex": 6,
+    "appliedChanges": [
+      "Columns renamed: organization_id->org_id",
+      "Prefix added: app_",
+      "Schema prefix: tenant_1."
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 17 - Multi-tenant schema: add schema prefix per tenant",
+    "queryIndex": 7,
+    "appliedChanges": [
+      "Columns renamed: organization_id->org_id",
+      "Prefix added: app_",
+      "Schema prefix: tenant_1."
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 17 - Multi-tenant schema: add schema prefix per tenant",
+    "queryIndex": 8,
+    "appliedChanges": [
+      "Columns renamed: organization_id->org_id",
+      "Prefix added: app_",
+      "Schema prefix: tenant_1."
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 18 - Data type migration: rename columns for type changes",
+    "queryIndex": 0,
+    "appliedChanges": [
+      "Columns renamed: total_cost->cost_amount, latency->response_time_ms, description->content_summary"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 18 - Data type migration: rename columns for type changes",
+    "queryIndex": 1,
+    "appliedChanges": [
+      "Columns renamed: total_cost->cost_amount, latency->response_time_ms, description->content_summary"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 18 - Data type migration: rename columns for type changes",
+    "queryIndex": 2,
+    "appliedChanges": [
+      "Columns renamed: total_cost->cost_amount, latency->response_time_ms, description->content_summary"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 18 - Data type migration: rename columns for type changes",
+    "queryIndex": 3,
+    "appliedChanges": [
+      "Columns renamed: total_cost->cost_amount, latency->response_time_ms, description->content_summary"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 18 - Data type migration: rename columns for type changes",
+    "queryIndex": 4,
+    "appliedChanges": [
+      "Columns renamed: total_cost->cost_amount, latency->response_time_ms, description->content_summary"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 18 - Data type migration: rename columns for type changes",
+    "queryIndex": 5,
+    "appliedChanges": [
+      "Columns renamed: total_cost->cost_amount, latency->response_time_ms, description->content_summary"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 18 - Data type migration: rename columns for type changes",
+    "queryIndex": 6,
+    "appliedChanges": [
+      "Columns renamed: total_cost->cost_amount, latency->response_time_ms, description->content_summary"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 18 - Data type migration: rename columns for type changes",
+    "queryIndex": 7,
+    "appliedChanges": [
+      "Columns renamed: total_cost->cost_amount, latency->response_time_ms, description->content_summary"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 18 - Data type migration: rename columns for type changes",
+    "queryIndex": 8,
+    "appliedChanges": [
+      "Columns renamed: total_cost->cost_amount, latency->response_time_ms, description->content_summary"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 19 - Microservices split: separate tables by domain",
+    "queryIndex": 0,
+    "appliedChanges": [
+      "Tables renamed: conversations->chat_sessions, clusters->content_clusters, themes->topic_categories",
+      "Columns renamed: session_id->chat_session_id, cluster_id->content_cluster_id, theme_id->topic_category_id"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 19 - Microservices split: separate tables by domain",
+    "queryIndex": 1,
+    "appliedChanges": [
+      "Tables renamed: conversations->chat_sessions, clusters->content_clusters, themes->topic_categories",
+      "Columns renamed: session_id->chat_session_id, cluster_id->content_cluster_id, theme_id->topic_category_id"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 19 - Microservices split: separate tables by domain",
+    "queryIndex": 2,
+    "appliedChanges": [
+      "Tables renamed: conversations->chat_sessions, clusters->content_clusters, themes->topic_categories",
+      "Columns renamed: session_id->chat_session_id, cluster_id->content_cluster_id, theme_id->topic_category_id"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 19 - Microservices split: separate tables by domain",
+    "queryIndex": 3,
+    "appliedChanges": [
+      "Tables renamed: conversations->chat_sessions, clusters->content_clusters, themes->topic_categories",
+      "Columns renamed: session_id->chat_session_id, cluster_id->content_cluster_id, theme_id->topic_category_id"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 19 - Microservices split: separate tables by domain",
+    "queryIndex": 4,
+    "appliedChanges": [
+      "Tables renamed: conversations->chat_sessions, clusters->content_clusters, themes->topic_categories",
+      "Columns renamed: session_id->chat_session_id, cluster_id->content_cluster_id, theme_id->topic_category_id"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 19 - Microservices split: separate tables by domain",
+    "queryIndex": 5,
+    "appliedChanges": [
+      "Tables renamed: conversations->chat_sessions, clusters->content_clusters, themes->topic_categories",
+      "Columns renamed: session_id->chat_session_id, cluster_id->content_cluster_id, theme_id->topic_category_id"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 19 - Microservices split: separate tables by domain",
+    "queryIndex": 6,
+    "appliedChanges": [
+      "Tables renamed: conversations->chat_sessions, clusters->content_clusters, themes->topic_categories",
+      "Columns renamed: session_id->chat_session_id, cluster_id->content_cluster_id, theme_id->topic_category_id"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 19 - Microservices split: separate tables by domain",
+    "queryIndex": 7,
+    "appliedChanges": [
+      "Tables renamed: conversations->chat_sessions, clusters->content_clusters, themes->topic_categories",
+      "Columns renamed: session_id->chat_session_id, cluster_id->content_cluster_id, theme_id->topic_category_id"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 19 - Microservices split: separate tables by domain",
+    "queryIndex": 8,
+    "appliedChanges": [
+      "Tables renamed: conversations->chat_sessions, clusters->content_clusters, themes->topic_categories",
+      "Columns renamed: session_id->chat_session_id, cluster_id->content_cluster_id, theme_id->topic_category_id"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 20 - Audit trail: add audit columns",
+    "queryIndex": 0,
+    "appliedChanges": [
+      "Columns renamed: created_at->created_at_audit, organization_id->org_id_audit",
+      "Prefix added: audit_"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 20 - Audit trail: add audit columns",
+    "queryIndex": 1,
+    "appliedChanges": [
+      "Columns renamed: created_at->created_at_audit, organization_id->org_id_audit",
+      "Prefix added: audit_"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 20 - Audit trail: add audit columns",
+    "queryIndex": 2,
+    "appliedChanges": [
+      "Columns renamed: created_at->created_at_audit, organization_id->org_id_audit",
+      "Prefix added: audit_"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 20 - Audit trail: add audit columns",
+    "queryIndex": 3,
+    "appliedChanges": [
+      "Columns renamed: created_at->created_at_audit, organization_id->org_id_audit",
+      "Prefix added: audit_"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 20 - Audit trail: add audit columns",
+    "queryIndex": 4,
+    "appliedChanges": [
+      "Columns renamed: created_at->created_at_audit, organization_id->org_id_audit",
+      "Prefix added: audit_"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 20 - Audit trail: add audit columns",
+    "queryIndex": 5,
+    "appliedChanges": [
+      "Columns renamed: created_at->created_at_audit, organization_id->org_id_audit",
+      "Prefix added: audit_"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 20 - Audit trail: add audit columns",
+    "queryIndex": 6,
+    "appliedChanges": [
+      "Columns renamed: created_at->created_at_audit, organization_id->org_id_audit",
+      "Prefix added: audit_"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 20 - Audit trail: add audit columns",
+    "queryIndex": 7,
+    "appliedChanges": [
+      "Columns renamed: created_at->created_at_audit, organization_id->org_id_audit",
+      "Prefix added: audit_"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 20 - Audit trail: add audit columns",
+    "queryIndex": 8,
+    "appliedChanges": [
+      "Columns renamed: created_at->created_at_audit, organization_id->org_id_audit",
+      "Prefix added: audit_"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 21 - Performance optimization: denormalize and rename",
+    "queryIndex": 0,
+    "appliedChanges": [
+      "Tables renamed: conversations->conversations_denormalized",
+      "Columns renamed: input_cluster_id->cluster_description, session_id->session_uuid",
+      "Dropped: latency"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 21 - Performance optimization: denormalize and rename",
+    "queryIndex": 1,
+    "appliedChanges": [
+      "Tables renamed: conversations->conversations_denormalized",
+      "Columns renamed: input_cluster_id->cluster_description, session_id->session_uuid",
+      "Dropped: latency"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 21 - Performance optimization: denormalize and rename",
+    "queryIndex": 2,
+    "appliedChanges": [
+      "Tables renamed: conversations->conversations_denormalized",
+      "Columns renamed: input_cluster_id->cluster_description, session_id->session_uuid",
+      "Dropped: latency"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 21 - Performance optimization: denormalize and rename",
+    "queryIndex": 3,
+    "appliedChanges": [
+      "Tables renamed: conversations->conversations_denormalized",
+      "Columns renamed: input_cluster_id->cluster_description, session_id->session_uuid",
+      "Dropped: latency"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 21 - Performance optimization: denormalize and rename",
+    "queryIndex": 4,
+    "appliedChanges": [
+      "Tables renamed: conversations->conversations_denormalized",
+      "Columns renamed: input_cluster_id->cluster_description, session_id->session_uuid",
+      "Dropped: latency"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 21 - Performance optimization: denormalize and rename",
+    "queryIndex": 5,
+    "appliedChanges": [
+      "Tables renamed: conversations->conversations_denormalized",
+      "Columns renamed: input_cluster_id->cluster_description, session_id->session_uuid",
+      "Dropped: latency"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 21 - Performance optimization: denormalize and rename",
+    "queryIndex": 6,
+    "appliedChanges": [
+      "Tables renamed: conversations->conversations_denormalized",
+      "Columns renamed: input_cluster_id->cluster_description, session_id->session_uuid",
+      "Dropped: latency"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 21 - Performance optimization: denormalize and rename",
+    "queryIndex": 7,
+    "appliedChanges": [
+      "Tables renamed: conversations->conversations_denormalized",
+      "Columns renamed: input_cluster_id->cluster_description, session_id->session_uuid",
+      "Dropped: latency"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 21 - Performance optimization: denormalize and rename",
+    "queryIndex": 8,
+    "appliedChanges": [
+      "Tables renamed: conversations->conversations_denormalized",
+      "Columns renamed: input_cluster_id->cluster_description, session_id->session_uuid",
+      "Dropped: latency"
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 22 - Complete overhaul: prefix, schema, renames, operators",
+    "queryIndex": 0,
+    "appliedChanges": [
+      "Tables renamed: conversations->sessions, clusters->groups",
+      "Columns renamed: session_id->id, organization_id->org, description->desc",
+      "Prefix added: v2_",
+      "Operators changed: ILIKE, @>",
+      "CTEs renamed: params->p, low_clarity_sessions->low_clarity",
+      "Schema prefix: prod."
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 22 - Complete overhaul: prefix, schema, renames, operators",
+    "queryIndex": 1,
+    "appliedChanges": [
+      "Tables renamed: conversations->sessions, clusters->groups",
+      "Columns renamed: session_id->id, organization_id->org, description->desc",
+      "Prefix added: v2_",
+      "Operators changed: ILIKE, @>",
+      "CTEs renamed: params->p, low_clarity_sessions->low_clarity",
+      "Schema prefix: prod."
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 22 - Complete overhaul: prefix, schema, renames, operators",
+    "queryIndex": 2,
+    "appliedChanges": [
+      "Tables renamed: conversations->sessions, clusters->groups",
+      "Columns renamed: session_id->id, organization_id->org, description->desc",
+      "Prefix added: v2_",
+      "Operators changed: ILIKE, @>",
+      "CTEs renamed: params->p, low_clarity_sessions->low_clarity",
+      "Schema prefix: prod."
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 22 - Complete overhaul: prefix, schema, renames, operators",
+    "queryIndex": 3,
+    "appliedChanges": [
+      "Tables renamed: conversations->sessions, clusters->groups",
+      "Columns renamed: session_id->id, organization_id->org, description->desc",
+      "Prefix added: v2_",
+      "Operators changed: ILIKE, @>",
+      "CTEs renamed: params->p, low_clarity_sessions->low_clarity",
+      "Schema prefix: prod."
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 22 - Complete overhaul: prefix, schema, renames, operators",
+    "queryIndex": 4,
+    "appliedChanges": [
+      "Tables renamed: conversations->sessions, clusters->groups",
+      "Columns renamed: session_id->id, organization_id->org, description->desc",
+      "Prefix added: v2_",
+      "Operators changed: ILIKE, @>",
+      "CTEs renamed: params->p, low_clarity_sessions->low_clarity",
+      "Schema prefix: prod."
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 22 - Complete overhaul: prefix, schema, renames, operators",
+    "queryIndex": 5,
+    "appliedChanges": [
+      "Tables renamed: conversations->sessions, clusters->groups",
+      "Columns renamed: session_id->id, organization_id->org, description->desc",
+      "Prefix added: v2_",
+      "Operators changed: ILIKE, @>",
+      "CTEs renamed: params->p, low_clarity_sessions->low_clarity",
+      "Schema prefix: prod."
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 22 - Complete overhaul: prefix, schema, renames, operators",
+    "queryIndex": 6,
+    "appliedChanges": [
+      "Tables renamed: conversations->sessions, clusters->groups",
+      "Columns renamed: session_id->id, organization_id->org, description->desc",
+      "Prefix added: v2_",
+      "Operators changed: ILIKE, @>",
+      "CTEs renamed: params->p, low_clarity_sessions->low_clarity",
+      "Schema prefix: prod."
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 22 - Complete overhaul: prefix, schema, renames, operators",
+    "queryIndex": 7,
+    "appliedChanges": [
+      "Tables renamed: conversations->sessions, clusters->groups",
+      "Columns renamed: session_id->id, organization_id->org, description->desc",
+      "Prefix added: v2_",
+      "Operators changed: ILIKE, @>",
+      "CTEs renamed: params->p, low_clarity_sessions->low_clarity",
+      "Schema prefix: prod."
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  },
+  {
+    "scenario": "Scenario 22 - Complete overhaul: prefix, schema, renames, operators",
+    "queryIndex": 8,
+    "appliedChanges": [
+      "Tables renamed: conversations->sessions, clusters->groups",
+      "Columns renamed: session_id->id, organization_id->org, description->desc",
+      "Prefix added: v2_",
+      "Operators changed: ILIKE, @>",
+      "CTEs renamed: params->p, low_clarity_sessions->low_clarity",
+      "Schema prefix: prod."
+    ],
+    "semanticIssues": {
+      "missingTables": [],
+      "missingColumns": []
+    },
+    "validSQL": true
+  }
+]
